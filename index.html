@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101010">
+<title>Mi-Kyung Kim — 3D Environment Artist</title>
+<link rel="stylesheet" href="portfolio.css">
+<script defer src="catalog.js"></script>
+<script defer src="portfolio.js"></script>
+</head>
+<body>
+<header>
+<a href="#about" aria-label="Mi-Kyung Kim home"><svg viewBox="0 0 62 34" width="58" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="miter" aria-hidden="true"><path d="M4 32V6l14 17L32 6v26M40 2v30m18-29L43 17l15 14"/></svg></a>
+<nav><a href="#about">About</a><a href="#professional">Professional</a><a href="#personal">Personal Works</a></nav>
+<button class="email glass" title="Copy gimmex7@naver.com">Email <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg></button>
+</header>
+<main>
+<div id="about">
+<section id="hero">
+<img id="cover" alt="" fetchpriority="high">
+<div class="intro">
+<div class="label">3D Environment Artist</div>
+<h1>Mi-Kyung Kim</h1>
+<div class="actions"><a class="primary" href="#personal">View works <span>↗</span></a><a class="glass" href="#resume">Resume <span>↓</span></a></div>
+</div>
+<div class="controls"><div id="meter"></div><button id="featured" aria-live="polite"></button><button class="glass prev" aria-label="Previous featured work">‹</button><button class="glass next" aria-label="Next featured work">›</button></div>
+</section>
+<section class="wrap"><div class="heading"><h2>Selected Works</h2><a href="#all">View all ↗</a></div><div id="selection" class="grid"></div></section>
+<section class="wrap" id="resume">
+<div class="heading"><h2>Resume</h2>Mi Kyung Kim &nbsp; / &nbsp; 김미경</div>
+<div class="cv">
+<section><h3>Experience</h3>
+<p><small>2026 · Seoul, KR</small>그리드 스페이스</p>
+<p><small>2024 – 2025 · Seoul, KR</small><button data-company="cloud">콘텐츠 클라우드 ↗</button></p>
+<p><small>2022 – 2023 · California, US</small><button data-company="dream">Dreamscape Immersive ↗</button></p></section>
+<section><h3>Projects</h3>
+<p><small>2026.01 – 04</small>Driving Simulation</p>
+<p><small>2024.09 – 2025.01</small>Gangneung DT</p>
+<p><small>2024.06 – 08</small>Lexus Project LM</p>
+<p><small>2022.09 – 2023.04</small>ASU Online Dreamscape Learn</p></section>
+<section><h3>Education</h3>
+<p><small>2017 – 2022</small>Laguna College of Art and Design<br>Game Art B.F.A.</p>
+<p><small>2010 – 2015</small>홍익대학교 세종캠퍼스<br>영상 애니메이션 학사</p></section>
+<section><h3>Skills</h3>
+<p><small>Software</small>Autodesk 3ds Max, Maxon ZBrush, RizomUV, Knald, Substance Painter, Substance Designer, Photoshop, Marmoset, Unreal Engine</p>
+<p><small>Languages</small>Korean (native), English, Japanese</p></section>
+</div>
+<div class="actions"><a class="glass" href="#personal">Works ↗</a><a class="glass" href="#professional">Professional ↗</a></div>
+</section>
+</div>
+<section id="gallery" class="wrap" hidden><h1></h1><div id="filters"></div><div class="grid" id="cards"></div></section>
+</main>
+<footer>© Mi-Kyung Kim<button class="email">Email ✉</button><button id="top">Back to top ↑</button></footer>
+<dialog aria-labelledby="title">
+<div class="viewer">
+<div id="stage"><div id="zoom"><img id="art" alt="" tabindex="0" role="button" aria-haspopup="dialog" draggable="false" title="Click for a closer look · Scroll to change image"></div><button class="glass prev" aria-label="Previous project" title="Previous project">‹</button><button class="glass next" aria-label="Next project" title="Next project">›</button></div>
+<aside><button class="glass" id="close" aria-label="Close viewer" autofocus>×</button><small id="counter"></small><h2 id="title"></h2><div id="details"></div><div id="thumbs"></div></aside>
+</div></dialog>
+<dialog id="detail" aria-labelledby="detailName">
+  <div id="detailBar">
+    <strong id="detailName"></strong>
+    <button id="less" aria-label="Zoom out">−</button>
+    <button id="fit" title="Fit image" aria-label="Fit image">100%</button>
+    <button id="plus" aria-label="Zoom in">+</button>
+    <button id="dismiss" aria-label="Close detail" autofocus>×</button>
+  </div>
+  <div id="detailView"><img id="detailArt" alt="" draggable="false"></div>
+</dialog>
+<output role="status" hidden></output>
+</body></html>

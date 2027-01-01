@@ -1,0 +1,9 @@
+/_site/
+/generated/
+/catalog.js
+/catalog.js.tmp
+/__pycache__/
+/.export-*/
+/MK-Portfolio-Offline.zip
+Thumbs.db
+.DS_Store
