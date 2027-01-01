@@ -16,11 +16,8 @@ Export.cmd는 저장소에 MK-Portfolio-Offline.zip을 새로 만듭니다. 기�
 
 ## 이력서용 사이트
 
-공개 권한이 있는 파일만 포함하세요. 공개 저장소에서는 배포 대상이 아닌 파일과 커밋 기록도 열람할 수 있습니다.
+GitHub 저장소는 비공개로 유지합니다. Cloudflare Pages에서 이 저장소만 연결하고 main 브랜치, 빌드 명령 python build.py --site, 출력 폴더 _site를 지정합니다. Python 패키지는 requirements.txt로 설치합니다.
 
-1. GitHub Desktop에서 변경 파일을 확인하고 Commit to main을 누릅니다. 원격 저장소가 없으면 Publish repository로 연결합니다. GitHub Free에서 Pages를 쓰려면 공개 저장소가 필요합니다.
-2. GitHub 웹에서 저장소의 Settings → Pages → Build and deployment → Source를 GitHub Actions로 지정합니다.
-3. Actions → Portfolio Pages → Run workflow에서 main을 선택합니다. 이후에는 main에 Push origin을 할 때 자동으로 빌드하고 배포합니다.
-4. Settings → Pages에 표시된 사이트 주소를 로그아웃한 브라우저에서 확인한 뒤 이력서 PDF에 링크로 넣습니다.
+연동 후 GitHub Desktop에서 변경 사항을 검토하고 Commit to main, Push origin 순으로 진행하면 Cloudflare가 배포합니다. GitHub Actions는 수동 빌드 검사 전용입니다.
 
-빌드는 build.py --site로 _site 폴더에 필요한 파일만 만듭니다. catalog.js와 generated 폴더는 자동 생성되므로 수정하거나 커밋할 필요가 없습니다.
+공개 권한이 있는 이미지만 작품 폴더에 추가하세요. 검색 제외는 접근 제한이 아니므로 주소를 아는 사람은 원본을 볼 수 있습니다. 배포 후 홈페이지와 이미지 응답의 X-Robots-Tag, 홈페이지의 robots 메타 태그를 확인합니다.

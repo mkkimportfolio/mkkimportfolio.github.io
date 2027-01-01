@@ -133,5 +133,7 @@ if __name__ == '__main__':
         if site.exists():
             sys.exit('Use a fresh build directory. _site already exists.')
         build(site)
+        shutil.copyfile(ROOT / '_headers', site / '_headers')
     else:
         build(ROOT)
+
